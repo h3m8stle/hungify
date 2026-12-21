@@ -1,9 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&color=C2F784&size=35&width=900&height=100&lines=Hello+World%2C+I'm+Hung+!)](https://git.io/typing-svg) 
-_Quote Today (12/20/2026, 09:57:31 AM)_
+_Quote Today (12/21/2026, 10:17:52 AM)_
 ___
->**_The fundamental human fallacy: the illusion that a change in external circumstances will lead to permanent bliss. That the attainment of a future goal will make you satisfied forever. The illusion is so entrenched that it persists despite being refuted by repeated experience. @_**
+>**_Heroes are heroes because they are heroic in behaviour, not because they won or lost._**
 ___
 
-## __**_TheAncientSage_**
+## __**_Nassim Nicholas Taleb_**
 
 ![RobotDance](src/assets/images/robot-dancing-dribble.gif?style=center)
