@@ -1,9 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&color=C2F784&size=35&width=900&height=100&lines=Hello+World%2C+I'm+Hung+!)](https://git.io/typing-svg) 
-_Quote Today (12/23/2026, 11:10:05 AM)_
+_Quote Today (12/24/2026, 11:16:33 AM)_
 ___
->**_Never let people who choose the path of least resistance steer you away from your chosen path of most resistance. David Goggins (See also:_**
+>**_It takes courage to accept life fully, to say yes to our life, yes to our karma, yes to our mind, emotions and whatever else unfolds._**
 ___
 
-## __**__**
+## __**_Dzigar Kongtrul Rinpoche_**
 
 ![RobotDance](src/assets/images/robot-dancing-dribble.gif?style=center)
