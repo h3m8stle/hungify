@@ -1,9 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&color=C2F784&size=35&width=900&height=100&lines=Hello+World%2C+I'm+Hung+!)](https://git.io/typing-svg) 
-_Quote Today (12/25/2026, 10:57:51 AM)_
+_Quote Today (12/26/2026, 10:56:13 AM)_
 ___
->**_To not be distracted by the darkness of others, to head towards the light. To be good without hesitation, even when other people are not. That’s our job._**
+>**_Discard your misperceptions. Stop being jerked like a puppet. Limit yourself to the present._**
 ___
 
-## __**_The Daily Stoic_**
+## __**_Marcus Aurelius_**
 
 ![RobotDance](src/assets/images/robot-dancing-dribble.gif?style=center)
