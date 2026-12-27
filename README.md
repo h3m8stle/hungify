@@ -1,9 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&color=C2F784&size=35&width=900&height=100&lines=Hello+World%2C+I'm+Hung+!)](https://git.io/typing-svg) 
-_Quote Today (12/26/2026, 10:56:13 AM)_
+_Quote Today (12/27/2026, 10:38:07 AM)_
 ___
->**_Discard your misperceptions. Stop being jerked like a puppet. Limit yourself to the present._**
+>**_Finding information is easier than ever. Filtering information is harder than ever. We are bombarded with irrelevant data and unsolicited stimulation. Choosing what to ignore is as important as choosing what to pay attention to. @_**
 ___
 
-## __**_Marcus Aurelius_**
+## __**_TheStoicEmperor_**
 
 ![RobotDance](src/assets/images/robot-dancing-dribble.gif?style=center)
