@@ -1,9 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&color=C2F784&size=35&width=900&height=100&lines=Hello+World%2C+I'm+Hung+!)](https://git.io/typing-svg) 
-_Quote Today (12/28/2026, 10:59:31 AM)_
+_Quote Today (12/29/2026, 12:22:56 PM)_
 ___
->**_As each day arises, welcome it as the very best day of all, and make it your own possession. We must seize what flees._**
+>**_A fit body, a calm mind, a house full of love. These things cannot be bought — they must be earned._**
 ___
 
-## __**_Seneca_**
+## __**_Naval Ravikant_**
 
 ![RobotDance](src/assets/images/robot-dancing-dribble.gif?style=center)
