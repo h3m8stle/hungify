@@ -1,9 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&color=C2F784&size=35&width=900&height=100&lines=Hello+World%2C+I'm+Hung+!)](https://git.io/typing-svg) 
-_Quote Today (12/29/2026, 12:22:56 PM)_
+_Quote Today (12/30/2026, 11:18:23 AM)_
 ___
->**_A fit body, a calm mind, a house full of love. These things cannot be bought — they must be earned._**
+>**_The wise man listens to meaning, the fool only gets the noise._**
 ___
 
-## __**_Naval Ravikant_**
+## __**_Nassim Nicholas Taleb_**
 
 ![RobotDance](src/assets/images/robot-dancing-dribble.gif?style=center)
